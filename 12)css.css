@@ -1,0 +1,13 @@
+a:visited{
+    color: brown;
+}
+a:active{
+    background-color: palegreen;
+}
+a:hover{
+    background-color: blue;
+    color: white;
+}
+p:first-child{
+    background-color: darkkhaki;
+}

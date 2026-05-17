@@ -1,0 +1,10 @@
+div>p{
+    background-color: palegoldenrod;
+    color: violet;
+}
+span>div{
+    color: green;
+}
+div{
+    color: brown;
+}

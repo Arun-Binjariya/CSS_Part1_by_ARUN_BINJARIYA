@@ -1,0 +1,45 @@
+div{
+    width: 50vw;
+}
+.d1{
+    box-sizing: border-box;
+    border: 2px solid black;
+    width: 50vmin;
+    font-size: 15px;
+    background-color: rgb(109, 128, 180);
+}
+.d2{
+    margin-top: 2vw;
+    box-sizing: border-box;
+    border: 2px solid black;
+    width: 30vmax;
+    font-size: 15px;
+    background-color: rgb(156, 237, 211);
+}
+.d3{
+    margin-top: 2vw;
+    box-sizing: border-box;
+    border: 2px solid black;
+    min-height: 100px;
+    font-size: 15px;
+    background-color: rgb(207, 237, 156);
+}
+.d4{
+    margin-top: 2vw;
+    box-sizing: border-box;
+    border: 2px solid black;
+    min-width: 60vw;
+    font-size: 15px;
+    background-color: rgb(130, 47, 156);
+}
+.d5{
+    margin-top: 2vw;
+    box-sizing: border-box;
+    border: 2px solid black;
+    width: 50vw;
+    font-size: 15px;
+    background-color: rgb(156, 237, 211);
+}
+.d5 p{
+    width: 50%;
+}

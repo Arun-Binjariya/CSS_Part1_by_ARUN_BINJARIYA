@@ -1,0 +1,14 @@
+p{
+    white-space: nowrap;
+    border: 2px solid black;
+    width: 150px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+div{
+    white-space: nowrap;
+    border: 2px solid black;
+    width: 150px;
+    text-overflow: clip;
+    overflow: hidden;
+}

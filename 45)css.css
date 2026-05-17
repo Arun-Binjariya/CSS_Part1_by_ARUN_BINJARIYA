@@ -1,0 +1,8 @@
+.box{
+    border: 2px solid black;
+    padding: 20px;
+    box-shadow: 15px 5px 15px 5px #888888;
+}
+p{
+    text-shadow: 2px 2px 4px #e45e5e;
+}

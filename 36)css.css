@@ -1,0 +1,6 @@
+h1.yellow:hover{
+    color: antiquewhite;
+}
+a.a1class.a2class[href]:hover{
+    color: aqua;
+}

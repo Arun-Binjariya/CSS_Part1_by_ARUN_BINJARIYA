@@ -1,0 +1,12 @@
+.box{
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid burlywood;
+    display: inline;
+    display: none;
+}
+span{
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid rgb(140, 140, 249);
+}

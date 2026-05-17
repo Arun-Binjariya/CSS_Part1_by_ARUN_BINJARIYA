@@ -1,0 +1,37 @@
+#okdiv{
+    color: rgb(108, 229, 108);
+}
+.red{
+    color: red;
+    background-color: aqua;
+}
+div{
+    color: cadetblue;
+}
+.blue{
+    color: blue;
+    background-color: bisque;
+}
+.green{
+    color: green;
+    background-color: chocolate;
+}
+.pink{
+    color: pink;
+}
+#okp{
+    color: brown;
+}
+.yellow{
+    color: yellow;
+}
+p{
+    color: aquamarine;
+}
+.purple{
+    color: purple;
+}
+#okspan{
+    background-color: beige;
+    color: rgb(90, 165, 165);
+}
